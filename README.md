@@ -1,8 +1,3 @@
-### 2. Frontend `README.md` (`skillpilot-frontend`)
-
-Save this as `README.md` inside `C:\Users\sujit\Downloads\skillpilot-release-candidate\release-candidate\frontend`:
-
-```markdown
 # SkillPilot — AI Interview & Coding Studio (Frontend)
 
 React + TypeScript single-page workspace for **SkillPilot**, delivering structured resume analysis, adaptive AI interviews, live Java/Python coding assessments, and performance analytics.
@@ -28,8 +23,8 @@ React + TypeScript single-page workspace for **SkillPilot**, delivering structur
 
 ## Environment Variables
 
-Configure these in `.env` (or in Netlify Site Environment Variables):
+Configure these in `.env` locally or in Netlify Site Environment Variables:
 
 ```env
-VITE_API_ORIGIN=[https://your-backend-origin.example.com](https://your-backend-origin.example.com)
-VITE_API_BASE_URL=[https://your-backend-origin.example.com/api/resume](https://your-backend-origin.example.com/api/resume)
+VITE_API_ORIGIN=http://localhost:8080
+VITE_API_BASE_URL=http://localhost:8080/api/resume
