@@ -100,3 +100,17 @@ src/
 ├── stores/            # Zustand stores for auth, active sessions, and UI preferences
 └── types/             # TypeScript interfaces matching backend DTOs
 ```
+## Screenshots
+
+### Dashboard & Performance Telemetry
+<img width="1910" height="907" alt="image" src="https://github.com/user-attachments/assets/09b17288-5a98-4751-87be-8c6036f6afd9" />
+
+
+### Resume Upload & Skill Mapping
+<img width="1892" height="897" alt="image" src="https://github.com/user-attachments/assets/17590ba9-8778-4e40-b046-d25c66ea5f51" />
+
+### Adaptive AI Interview & Rubric Feedback
+<img width="1896" height="903" alt="image" src="https://github.com/user-attachments/assets/7f45ff1b-97b7-44bf-8915-9ed1bc071cfa" />
+
+### Coding Studio (Java & Python Sandbox)
+<img width="1903" height="907" alt="image" src="https://github.com/user-attachments/assets/5542a0f9-2775-4e3d-87cf-be4b882e9ebd" />
