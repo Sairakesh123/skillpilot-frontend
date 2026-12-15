@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 252 89% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 94%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 214 32% 94%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 252 89% 95%;
+    --accent-foreground: 252 75% 42%;
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 89%;
+    --input: 214 32% 89%;
+    --ring: 252 89% 61%;
+    --success: 152 69% 41%;
+    --warning: 38 92% 50%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 224 28% 5%;
+    --foreground: 226 42% 96%;
+    --card: 224 26% 8%;
+    --card-foreground: 226 42% 96%;
+    --popover: 224 26% 10%;
+    --popover-foreground: 226 42% 96%;
+    --primary: 252 95% 69%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 224 21% 13%;
+    --secondary-foreground: 226 30% 90%;
+    --muted: 224 21% 13%;
+    --muted-foreground: 222 18% 63%;
+    --accent: 252 40% 18%;
+    --accent-foreground: 252 95% 84%;
+    --destructive: 0 74% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 225 22% 16%;
+    --input: 225 22% 16%;
+    --ring: 252 95% 69%;
+    --success: 155 66% 52%;
+    --warning: 38 92% 58%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: "Inter", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-width: 320px;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
